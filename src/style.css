@@ -1,0 +1,174 @@
+@font-face {
+  font-family: 'CoffeeFont';
+  src: url('./fonts/DeliusSwashCaps-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Roboto';
+  src: url('./fonts/Roboto_Condensed-Regular.woff2') format('woff2');
+  font-display: swap;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background-color: rgb(253, 248, 243);
+}
+body::-webkit-scrollbar{
+    display: none;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 30px;
+    height: 15vh;
+    border-bottom: 3px solid rgb(75, 46, 46);;
+}
+button{
+    margin: 0 10px;
+    width: 120px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    background-color: rgb(75, 46, 46);
+    color: rgb(253, 248, 243);
+    cursor: pointer;
+    box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.3);
+    font-family: CoffeeFont;
+    font-size: 1rem;
+}
+h1{
+    font-family: CoffeeFont;
+    font-size: 2.5rem;
+}
+button:hover{
+    background-color: rgb(90, 46, 46);
+}
+button:active{
+    background-color: rgb(110, 46, 46);
+}
+#content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: CoffeeFont;
+    width: 100vw;
+    height: 85vh;
+}
+.coffeeImage{
+    width: 500px;
+    height: 500px;
+}
+#content > .contentChild{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0 200px;
+}
+.menu-content{
+    display: flex;
+    flex-direction: column;
+}
+.menu-contentChild{
+
+    width: 50vw;
+    display: grid;
+    grid-template: 1fr 1fr / 1fr 1fr;
+    gap: 20px 0;
+    margin: 0;
+    padding: 0;
+    place-content: center;
+}
+.menu-drinks{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    gap: 0;
+    line-height: 0.3;
+}
+.menu-drinks > p{
+    font-size: 1.1rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+.menu-drinks > h2{
+    font-size: 1.7rem;
+    color: rgb(75, 46, 46);
+    border-bottom: 3px solid rgb(75, 46, 46);
+    padding-bottom: 15px;
+    width: 70%;
+    text-align: center;
+}
+.menu-title{
+    color: rgb(75, 46, 46);
+}
+.contact-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;;
+    margin: 0;
+    padding: 0;
+}
+.contact-content > form{
+    width: 40vw;
+    height: fit-content;
+    padding: 2rem;
+    font-family: Roboto;
+}
+input{
+    width: clamp(100px, 20vw ,250px);
+    height: 40px;
+    border: 1px solid rgb(224, 223, 223);
+    border-radius: 30px;
+    box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.1);
+    font-size: 1rem;
+}
+textarea{
+    resize: none;
+    border: 2px solid rgb(224, 223, 223);
+    box-shadow: 3px 3px 4px rgba(0, 0, 0, 0.1);
+    width: 70%;
+    height: clamp(100px, 30vh, 200px);
+    font-size: 1rem;
+}
+textarea:focus{
+    outline: 2px solid rgb(90, 46, 46);
+    border: none;
+}
+.form-row{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 20px 0;
+}
+input:focus{
+    outline: 2px solid rgb(90, 46, 46);
+    border: none;
+}
+legend{
+    font-size: 2.5rem;
+}
+fieldset{
+    border: 3px solid rgb(110, 46, 46);
+    padding: 20px;
+}
+label{
+    font-size: 1.3rem;
+}
+.submit-button{
+    font-family: Roboto;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    top: 30px;
+    transform: translate(-50%, -50%);
+}
